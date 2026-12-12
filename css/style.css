@@ -1,0 +1,201 @@
+:root {
+    --color-deep-navy: #182B39;
+    --color-steel-teal: #315C68;
+    --color-light-grey: #F3F5F7;
+    --color-white: #FFFFFF;
+    --color-charcoal: #263238;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--color-charcoal);
+    background-color: var(--color-white);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+    color: var(--color-deep-navy);
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+.navbar {
+    background-color: var(--color-white);
+    border-bottom: 1px solid #D5DCE0;
+    padding: 10px 0;
+    border-radius: 0;
+}
+
+.navbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-logo {
+    background-color: var(--color-deep-navy);
+    color: var(--color-white);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.brand-text {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.3;
+}
+
+.brand-name {
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--color-deep-navy);
+}
+
+.brand-subtitle {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--color-steel-teal);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.navbar .nav-link:hover {
+    color: var(--color-steel-teal);
+    border-bottom-color: var(--color-steel-teal);
+}
+
+.navbar .nav-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    min-width: 85px;
+    font-size: 14px;
+    color: var(--color-charcoal);
+    border-bottom: 3px solid transparent;
+    transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.navbar .nav-link i {
+    font-size: 24px;
+    line-height: 1;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+.btn {
+    border-radius: 0;
+    font-weight: 500;
+    transition: all 0.2s ease;
+}
+
+.btn-primary {
+    --bs-btn-bg: var(--color-deep-navy);
+    --bs-btn-border-color: var(--color-deep-navy);
+    --bs-btn-hover-bg: var(--color-steel-teal);
+    --bs-btn-hover-border-color: var(--color-steel-teal);
+    --bs-btn-active-bg: var(--color-steel-teal);
+    --bs-btn-active-border-color: var(--color-steel-teal);
+}
+
+.btn-outline-primary {
+    --bs-btn-color: var(--color-deep-navy);
+    --bs-btn-border-color: var(--color-deep-navy);
+    --bs-btn-hover-color: var(--color-white);
+    --bs-btn-hover-bg: var(--color-steel-teal);
+    --bs-btn-hover-border-color: var(--color-steel-teal);
+    --bs-btn-active-color: var(--color-white);
+    --bs-btn-active-bg: var(--color-steel-teal);
+    --bs-btn-active-border-color: var(--color-steel-teal);
+}
+
+footer {
+    background-color: var(--color-deep-navy);
+    color: var(--color-white);
+    border-top: 3px solid var(--color-steel-teal);
+}
+
+footer h3 {
+    color: var(--color-white);
+    font-size: 22px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #CBD5E1;
+}
+
+footer a {
+    color: var(--color-white);
+    font-size: 24px;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+footer a:hover {
+    color: #A8C5CC;
+}
+
+#hero h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-weight: 700;
+    letter-spacing: -1.5px;
+}
+
+#hero h2 {
+    font-size: clamp(1.4rem, 2.5vw, 2rem);
+    font-weight: 500;
+    color: var(--color-steel-teal);
+}
+
+#projects .card-img-top {
+    width: 100%;
+    height: 160px;
+    object-fit: contain;
+    padding: 20px;
+}
+
+#projects .card {
+    border-radius: 0;
+    border: 1px solid #D5DCE0;
+    border-top: 3px solid var(--color-steel-teal);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#projects .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+
+#education .card {
+    border-radius: 0;
+    border: 1px solid #D5DCE0;
+    border-top: 3px solid var(--color-steel-teal);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+#experience .accordion {
+    --bs-accordion-border-radius: 0;
+    --bs-accordion-inner-border-radius: 0;
+    --bs-accordion-border-color: #D5DCE0;
+    --bs-accordion-active-bg: var(--color-deep-navy);
+    --bs-accordion-active-color: var(--color-white);
+    --bs-accordion-btn-color: var(--color-deep-navy);
+    --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(49, 92, 104, 0.25);
+}
+
+#experience .accordion-button:not(.collapsed)::after {
+    filter: brightness(0) invert(1);
+}
