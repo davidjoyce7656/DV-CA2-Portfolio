@@ -10,6 +10,9 @@ const year4Results = document.getElementById("year4Results")
 
 const backToTopBtn = document.getElementById('backToTopBtn');
 
+const navbarCollapse = document.querySelector(".navbar-collapse");
+const navLinks = document.querySelectorAll(".navbar-collapse .nav-link");
+
 function showResults(selectedResults, selectedButton) {
     year1Results.classList.add("d-none");
     year2Results.classList.add("d-none");
@@ -53,5 +56,18 @@ window.addEventListener("scroll", function(){
 })
 
 backToTopBtn.addEventListener("click", function() {
-    window.scrollTo(0, "smooth");
-})
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+
+navLinks.forEach(function(link) {
+    link.addEventListener("click", function() {
+        if (navbarCollapse.classList.contains("show")) {
+            bootstrap.Collapse.getOrCreateInstance(
+                navbarCollapse, { toggle: false }
+            ).hide();
+        }
+    });
+});
