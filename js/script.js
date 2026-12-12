@@ -13,6 +13,8 @@ const backToTopBtn = document.getElementById('backToTopBtn');
 const navbarCollapse = document.querySelector(".navbar-collapse");
 const navLinks = document.querySelectorAll(".navbar-collapse .nav-link");
 
+const contactModal = document.getElementById("contactModal");
+
 function showResults(selectedResults, selectedButton) {
     year1Results.classList.add("d-none");
     year2Results.classList.add("d-none");
@@ -54,6 +56,12 @@ window.addEventListener("scroll", function(){
         backToTopBtn.classList.add("d-none");
     }
 })
+
+contactModal.addEventListener("hide.bs.modal", function() {
+    if (contactModal.contains(document.activeElement)) {
+        document.activeElement.blur();
+    }
+});
 
 backToTopBtn.addEventListener("click", function() {
     window.scrollTo({
